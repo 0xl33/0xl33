@@ -15,6 +15,10 @@ Discord: @_0xl33
 
 | Client Name | Worked With | Tags | Date | Findings | Report | Notes |
 |:-----------:|:-----------:|:----:|:----:|:--------:|:------:|:-----:|
+| <h5>**Still Private**</h5> | Cyfrin | `Escrow` | Dec 2026 | <h5>**Still Private**</h5> | <h5>**Still Private**</h5> ||
+| [Tensora](https://x.com/taodotcom) | Pashov Audit Group | `Cross-chain intents`, `Bridge` | Dec 2026 | <h5>**Still Private**</h5> | <h5>**Still Private**</h5> | <h5>Private contest, 1st place</h5> |
+| <h5>**Still Private**</h5> | Cyfrin | `Perps`, `vAMM` | Nov 2026 | <h5>**Still Private**</h5> | <h5>**Still Private**</h5> ||
+| [RAI Dollar](https://x.com/rai_dollar) | Pashov Audit Group | `CDP`, `Stablecoin` | Nov 2026 | <h5>**Still Private**</h5> | <h5>**Still Private**</h5> | <h5>Private contest, 2nd place</h5> |
 | [Aave](https://x.com/aave) TokenLogic | Pashov Audit Group | `GHO`, `GSM` | Oct 2026 | <h5>**Still Private**</h5> | <h5>**Still Private**</h5> | <h5>Diff review</h5> |
 | [RAAC](https://x.com/Raacfi) | Pashov Audit Group | `Staking`, `Escrow`, `Governance` | Oct 2026 | <h5>**Still Private**</h5> | <h5>**Still Private**</h5> | <h5>Private contest, 1st place</h5> |
 | <h5>**Still Private**</h5> | Cyfrin | `Staking`, `Governance` | Sep 2026 | <h5>**Still Private**</h5> | <h5>**Still Private**</h5> ||
